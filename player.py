@@ -7,7 +7,7 @@ class Player(CircleShape):
     def __init__(self, x:int, y:int):
         super().__init__(x, y, PLAYER_RADIUS)
         self.rotation = 0
-        self.timer = 0
+        self.timer = 0.0
 
     def triangle(self):
         forward = pygame.Vector2(0, 1).rotate(self.rotation)
